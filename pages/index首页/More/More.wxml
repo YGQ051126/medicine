@@ -1,0 +1,346 @@
+<!--pages/index首页/More/More.wxml-->
+<!-- <text>pages/index首页/More/More.wxml</text> -->
+
+<!-- 切换栏 -->
+<view class="container">  
+<!-- 切换列表 -->
+  <view class="tab-bar">  
+    <view class="tab {{currentTab === 0 ? 'active' : ''}}" bindtap="switchTab" data-tab="all">全部</view>  
+    <view class="tab {{currentTab === 1 ? 'active' : ''}}" bindtap="switchTab" data-tab="formulas">方剂</view>  
+    <view class="tab {{currentTab === 2 ? 'active' : ''}}" bindtap="switchTab" data-tab="popularize">科普</view>  
+    <view class="tab {{currentTab === 3 ? 'active' : ''}}" bindtap="switchTab" data-tab="health">养生</view>  
+  </view>  
+  <!-- 内容部分 -->
+  <view class="content">  
+    <view wx:if="{{currentTab === 0}}">
+      <!-- 全部内容 -->
+      <view class="health">
+      <!-- 底下内容列表 -->
+      <view class="health_list" bind:tap="ToTherapy">
+      <!-- 左边：标题、内容、时间 -->
+      <view class="health_list_left">
+        <view class="health_list_item_title" style="font-size: 16px;">
+        血瘀学说与活血化瘀治法
+      </view>
+      <view class="health_list_item_essay" style="color: #999999;"> 
+        血瘀学说与活血化瘀血瘀学说与活血化瘀
+      </view>
+      <view class="health_list_time" style="color: #999999; font-size: small;">
+      2024-08-06
+      </view>
+      </view>
+      <!-- 右边：事件 -->
+      <view class="health_list_right">
+        <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+      </view>
+
+      </view>
+
+      <view class="health_list"  bind:tap="ToTherapy">
+      <!-- 左边：标题、内容、时间 -->
+      <view class="health_list_left">
+        <view class="health_list_item_title" style="font-size: 16px;">
+        血瘀学说与活血化瘀治法
+      </view>
+      <view class="health_list_item_essay" style="color: #999999;"> 
+        血瘀学说与活血化瘀血瘀学说与活血化瘀
+      </view>
+      <view class="health_list_time" style="color: #999999; font-size: small;">
+      2024-08-06
+      </view>
+      </view>
+      <!-- 右边：事件 -->
+      <view class="health_list_right">
+        <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+      </view>
+
+      </view>
+
+      <view class="health_list"  bind:tap="ToTherapy">
+      <!-- 左边：标题、内容、时间 -->
+      <view class="health_list_left">
+        <view class="health_list_item_title" style="font-size: 16px;">
+        血瘀学说与活血化瘀治法
+      </view>
+      <view class="health_list_item_essay" style="color: #999999;"> 
+        血瘀学说与活血化瘀血瘀学说与活血化瘀
+      </view>
+      <view class="health_list_time" style="color: #999999; font-size: small;">
+      2024-08-06
+      </view>
+      </view>
+      <!-- 右边：事件 -->
+      <view class="health_list_right">
+        <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+      </view>
+
+      </view>
+      </view>
+    </view>  
+
+    <view wx:if="{{currentTab === 1}}">
+      <!-- 方剂内容 -->
+      <view class="health">
+        <!-- 底下内容列表 -->
+      <view class="health_list"  bind:tap="ToTherapy">
+      <!-- 左边：标题、内容、时间 -->
+      <view class="health_list_left">
+        <view class="health_list_item_title" style="font-size: 16px;">
+        血瘀学说与活血化瘀治法
+      </view>
+      <view class="health_list_item_essay" style="color: #999999;"> 
+        血瘀学说与活血化瘀血瘀学说与活血化瘀
+      </view>
+      <view class="health_list_time" style="color: #999999; font-size: small;">
+      2024-08-06
+      </view>
+      </view>
+      <!-- 右边：事件 -->
+      <view class="health_list_right">
+        <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+      </view>
+
+      </view> 
+ 
+      <view class="health_list"  bind:tap="ToTherapy">
+      <!-- 左边：标题、内容、时间 -->
+      <view class="health_list_left">
+        <view class="health_list_item_title" style="font-size: 16px;">
+        血瘀学说与活血化瘀治法
+      </view>
+      <view class="health_list_item_essay" style="color: #999999;"> 
+        血瘀学说与活血化瘀血瘀学说与活血化瘀
+      </view>
+      <view class="health_list_time" style="color: #999999; font-size: small;">
+      2024-08-06
+      </view>
+      </view>
+      <!-- 右边：事件 -->
+      <view class="health_list_right">
+        <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+      </view>
+
+      </view> 
+ 
+      <view class="health_list"  bind:tap="ToTherapy">
+      <!-- 左边：标题、内容、时间 -->
+      <view class="health_list_left">
+        <view class="health_list_item_title" style="font-size: 16px;">
+        血瘀学说与活血化瘀治法
+      </view>
+      <view class="health_list_item_essay" style="color: #999999;"> 
+        血瘀学说与活血化瘀血瘀学说与活血化瘀
+      </view>
+      <view class="health_list_time" style="color: #999999; font-size: small;">
+      2024-08-06
+      </view>
+      </view>
+      <!-- 右边：事件 -->
+      <view class="health_list_right">
+        <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+      </view>
+
+      </view> 
+ 
+      <view class="health_list"  bind:tap="ToTherapy">
+      <!-- 左边：标题、内容、时间 -->
+      <view class="health_list_left">
+        <view class="health_list_item_title" style="font-size: 16px;">
+        血瘀学说与活血化瘀治法
+      </view>
+      <view class="health_list_item_essay" style="color: #999999;"> 
+        血瘀学说与活血化瘀血瘀学说与活血化瘀
+      </view>
+      <view class="health_list_time" style="color: #999999; font-size: small;">
+      2024-08-06
+      </view>
+      </view>
+      <!-- 右边：事件 -->
+      <view class="health_list_right">
+        <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+      </view>
+
+      </view> 
+ 
+      <view class="health_list"  bind:tap="ToTherapy">
+      <!-- 左边：标题、内容、时间 -->
+      <view class="health_list_left">
+        <view class="health_list_item_title" style="font-size: 16px;">
+        血瘀学说与活血化瘀治法
+      </view>
+      <view class="health_list_item_essay" style="color: #999999;"> 
+        血瘀学说与活血化瘀血瘀学说与活血化瘀
+      </view>
+      <view class="health_list_time" style="color: #999999; font-size: small;">
+      2024-08-06
+      </view>
+      </view>
+      <!-- 右边：事件 -->
+      <view class="health_list_right">
+        <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+      </view>
+
+      </view> 
+ 
+      <view class="health_list"  bind:tap="ToTherapy">
+      <!-- 左边：标题、内容、时间 -->
+      <view class="health_list_left">
+        <view class="health_list_item_title" style="font-size: 16px;">
+        血瘀学说与活血化瘀治法
+      </view>
+      <view class="health_list_item_essay" style="color: #999999;"> 
+        血瘀学说与活血化瘀血瘀学说与活血化瘀
+      </view>
+      <view class="health_list_time" style="color: #999999; font-size: small;">
+      2024-08-06
+      </view>
+      </view>
+      <!-- 右边：事件 -->
+      <view class="health_list_right">
+        <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+      </view>
+
+      </view> 
+
+      </view>
+
+    </view>  
+
+    <view wx:if="{{currentTab === 2}}">
+      <!-- 科普内容 -->
+      <view class="health">
+        <!-- 底下内容列表 -->
+      <view class="health_list"  bind:tap="ToTherapy">
+      <!-- 左边：标题、内容、时间 -->
+      <view class="health_list_left">
+        <view class="health_list_item_title" style="font-size: 16px;">
+        血瘀学说与活血化瘀治法
+      </view>
+      <view class="health_list_item_essay" style="color: #999999;"> 
+        血瘀学说与活血化瘀血瘀学说与活血化瘀
+      </view>
+      <view class="health_list_time" style="color: #999999; font-size: small;">
+      2024-08-06
+      </view>
+      </view>
+      <!-- 右边：事件 -->
+      <view class="health_list_right">
+        <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+      </view>
+
+      </view> 
+
+      </view>
+    </view>  
+
+    <view wx:if="{{currentTab === 3}}">
+      <!-- 养生内容 -->
+      <view class="health">
+        <!-- 底下内容列表 -->
+      <view class="health_list"  bind:tap="ToTherapy">
+      <!-- 左边：标题、内容、时间 -->
+      <view class="health_list_left">
+        <view class="health_list_item_title" style="font-size: 16px;">
+        血瘀学说与活血化瘀治法
+      </view>
+      <view class="health_list_item_essay" style="color: #999999;"> 
+        血瘀学说与活血化瘀血瘀学说与活血化瘀
+      </view>
+      <view class="health_list_time" style="color: #999999; font-size: small;">
+      2024-08-06
+      </view>
+      </view>
+      <!-- 右边：事件 -->
+      <view class="health_list_right">
+        <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+      </view>
+
+      </view> 
+ 
+      <view class="health_list"  bind:tap="ToTherapy">
+      <!-- 左边：标题、内容、时间 -->
+      <view class="health_list_left">
+        <view class="health_list_item_title" style="font-size: 16px;">
+        血瘀学说与活血化瘀治法
+      </view>
+      <view class="health_list_item_essay" style="color: #999999;"> 
+        血瘀学说与活血化瘀血瘀学说与活血化瘀
+      </view>
+      <view class="health_list_time" style="color: #999999; font-size: small;">
+      2024-08-06
+      </view>
+      </view>
+      <!-- 右边：事件 -->
+      <view class="health_list_right">
+        <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+      </view>
+
+      </view> 
+ 
+      <view class="health_list"  bind:tap="ToTherapy">
+      <!-- 左边：标题、内容、时间 -->
+      <view class="health_list_left">
+        <view class="health_list_item_title" style="font-size: 16px;">
+        血瘀学说与活血化瘀治法
+      </view>
+      <view class="health_list_item_essay" style="color: #999999;"> 
+        血瘀学说与活血化瘀血瘀学说与活血化瘀
+      </view>
+      <view class="health_list_time" style="color: #999999; font-size: small;">
+      2024-08-06
+      </view>
+      </view>
+      <!-- 右边：事件 -->
+      <view class="health_list_right">
+        <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+      </view>
+
+      </view> 
+ 
+      <view class="health_list"  bind:tap="ToTherapy">
+      <!-- 左边：标题、内容、时间 -->
+      <view class="health_list_left">
+        <view class="health_list_item_title" style="font-size: 16px;">
+        血瘀学说与活血化瘀治法
+      </view>
+      <view class="health_list_item_essay" style="color: #999999;"> 
+        血瘀学说与活血化瘀血瘀学说与活血化瘀
+      </view>
+      <view class="health_list_time" style="color: #999999; font-size: small;">
+      2024-08-06
+      </view>
+      </view>
+      <!-- 右边：事件 -->
+      <view class="health_list_right">
+        <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+      </view>
+
+      </view> 
+ 
+ 
+      </view>
+
+
+    </view>  
+
+  </view>  
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

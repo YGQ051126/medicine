@@ -1,0 +1,27 @@
+/* search.wxss */
+  .photo {
+	display: flex;          /* 启用弹性布局 */
+	justify-content: center; /* 子元素水平居中 */
+	margin-top: 150rpx; /* 16px -> 32rpx */
+  }
+  
+  .photo view {
+	border: 2rpx solid #000; /* 1px -> 2rpx */
+	border-radius: 16rpx;     /* 8px -> 16rpx */
+	height: 300rpx;           /* 保持不变 */
+	width: 300rpx;            /* 保持不变 */
+	display: flex;             /* 启用弹性布局 */
+	flex-direction: column;    /* 子元素纵向排列 */
+	justify-content: center;   /* 垂直方向居中 */
+	align-items: center;       /* 水平方向居中 */
+  }
+  
+  .photo view image {
+	height: 200rpx;           /* 保持不变 */
+	width: 200rpx;            /* 保持不变 */
+  }
+  
+  image {
+	width: 400rpx;            /* 保持不变 */
+	height: 400rpx;           /* 保持不变 */
+  }

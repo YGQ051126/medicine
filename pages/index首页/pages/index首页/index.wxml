@@ -1,0 +1,26 @@
+<!-- 轮播图区域 -->
+<view>
+  <swiper 
+  autoplay 
+  interval="2000" 
+  indicator-dots 
+  indicator-color="#fff"
+  indicator-active-color="#f3514f"
+  circular
+  >
+    <swiper-item class="swiper">
+    <image src="../../image/hua2.png" show-menu-by-longpress="true"></image>
+    </swiper-item>
+
+    <swiper-item class="swiper1">
+    <image src="image/tz.png"></image>
+    </swiper-item>
+
+    <swiper-item>
+      3
+    </swiper-item>
+
+
+  </swiper>
+</view>
+<!--信息-->

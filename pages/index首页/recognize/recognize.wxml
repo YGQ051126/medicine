@@ -1,0 +1,107 @@
+<!--pages/index首页/recognize/recognize.wxml-->
+<!-- <text>pages/index首页/recognize/recognize.wxml</text> -->
+
+<!-- 顶部搜索模块 -->
+<view class="search-container">  
+  <input class="search-input" placeholder="搜索..." />  
+</view>
+
+<!-- 底下文章列表模块 -->
+<view class="article-all">
+  <!-- 每一个入口 -->
+  <view class="article-entry" bind:tap="ToArticle">
+    <text class="title">人参</text>
+    <view class="content">
+    人参（拉丁学名：Panax ginseng C. A. Mey.）是五加科、人参属多年生草本植物。高达60厘米；
+    </view>
+    <text class="publish-time">2024年8月8日21:40:53</text>
+    <text class="read-count">987人阅读</text>
+  </view>
+  
+  <view class="article-entry" bind:tap="ToArticle">
+    <text class="title">人参</text>
+    <view class="content">
+    人参（拉丁学名：Panax ginseng C. A. Mey.）是五加科、人参属多年生草本植物。高达60厘米；
+    </view>
+    <text class="publish-time">2024年8月8日21:40:53</text>
+    <text class="read-count">987人阅读</text>
+  </view>
+  
+  <view class="article-entry" bind:tap="ToArticle">
+    <text class="title">人参</text>
+    <view class="content">
+    人参（拉丁学名：Panax ginseng C. A. Mey.）是五加科、人参属多年生草本植物。高达60厘米；
+    </view>
+    <text class="publish-time">2024年8月8日21:40:53</text>
+    <text class="read-count">987人阅读</text>
+  </view>
+  
+  <view class="article-entry" bind:tap="ToArticle">
+    <text class="title">人参</text>
+    <view class="content">
+    人参（拉丁学名：Panax ginseng C. A. Mey.）是五加科、人参属多年生草本植物。高达60厘米；
+    </view>
+    <text class="publish-time">2024年8月8日21:40:53</text>
+    <text class="read-count">987人阅读</text>
+  </view>
+  <view class="article-entry" bind:tap="ToArticle">
+    <text class="title">人参</text>
+    <view class="content">
+    人参（拉丁学名：Panax ginseng C. A. Mey.）是五加科、人参属多年生草本植物。高达60厘米；
+    </view>
+    <text class="publish-time">2024年8月8日21:40:53</text>
+    <text class="read-count">987人阅读</text>
+  </view>
+  
+  <view class="article-entry" bind:tap="ToArticle">
+    <text class="title">人参</text>
+    <view class="content">
+    人参（拉丁学名：Panax ginseng C. A. Mey.）是五加科、人参属多年生草本植物。高达60厘米；
+    </view>
+    <text class="publish-time">2024年8月8日21:40:53</text>
+    <text class="read-count">987人阅读</text>
+  </view>
+  
+  <view class="article-entry" bind:tap="ToArticle">
+    <text class="title">人参</text>
+    <view class="content">
+    人参（拉丁学名：Panax ginseng C. A. Mey.）是五加科、人参属多年生草本植物。高达60厘米；
+    </view>
+    <text class="publish-time">2024年8月8日21:40:53</text>
+    <text class="read-count">987人阅读</text>
+  </view>
+  
+  <view class="article-entry" bind:tap="ToArticle">
+    <text class="title">人参</text>
+    <view class="content">
+    人参（拉丁学名：Panax ginseng C. A. Mey.）是五加科、人参属多年生草本植物。高达60厘米；
+    </view>
+    <text class="publish-time">2024年8月8日21:40:53</text>
+    <text class="read-count">987人阅读</text>
+  </view>
+  
+  <view class="article-entry" bind:tap="ToArticle">
+    <text class="title">人参</text>
+    <view class="content">
+    人参（拉丁学名：Panax ginseng C. A. Mey.）是五加科、人参属多年生草本植物。高达60厘米；
+    </view>
+    <text class="publish-time">2024年8月8日21:40:53</text>
+    <text class="read-count">987人阅读</text>
+  </view>
+  
+  <view class="article-entry" bind:tap="ToArticle">
+    <text class="title">人参</text>
+    <view class="content">
+    人参（拉丁学名：Panax ginseng C. A. Mey.）是五加科、人参属多年生草本植物。高达60厘米；
+    </view>
+    <text class="publish-time">2024年8月8日21:40:53</text>
+    <text class="read-count">987人阅读</text>
+  </view>
+
+  </view>
+
+
+
+
+
+

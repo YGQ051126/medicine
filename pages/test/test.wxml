@@ -1,0 +1,11 @@
+<!-- test.wxml - 中药识别测试页面 -->
+<view class="photo">
+  <view bind:tap="uploadImage">
+    <image src="photo.png" mode=""/>
+    <text>上传或拍照识别中药</text> 
+  </view>
+</view>
+<view class="container">
+  <image src="{{img}}"/>
+  <text>预测结果: {{result}}</text>
+</view>

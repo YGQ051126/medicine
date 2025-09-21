@@ -1,0 +1,52 @@
+<!-- search.wxml - 搜索页面 -->
+<view class="chat-container">
+  <!-- 聊天记录 -->
+  <scroll-view class="chat-history" scroll-y="true" scroll-top="{{scrollTop}}">
+    <block wx:for="{{chatHistory}}" wx:key="index">
+      <!-- 用户消息 -->
+      <view wx:if="{{item.role === 'user'}}" class="message user-message">
+        <view class="message-content user-content">
+          {{item.content}}
+        </view>
+        <view class="message-info">
+          <text class="message-time">{{item.time}}</text>
+        </view>
+      </view>
+      
+      <!-- AI消息 -->
+      <view wx:elif="{{item.role === 'assistant'}}" class="message ai-message">
+        <view class="message-content ai-content">
+          {{item.content}}
+        </view>
+        <view class="message-info">
+          <text class="message-time">{{item.time}}</text>
+        </view>
+      </view>
+      
+      <!-- 系统消息 -->
+      <view wx:elif="{{item.role === 'system'}}" class="message system-message">
+        <view class="message-content system-content">
+          {{item.content}}
+        </view>
+      </view>
+    </block>
+    
+    <!-- 加载状态 -->
+    <view wx:if="{{isLoading}}" class="message ai-message">
+      <view class="message-content ai-content">
+        <text>AI模型正在思考中...</text>
+      </view>
+    </view>
+  </scroll-view>
+
+  <!-- 输入区域 -->
+  <view class="input-container">
+    <input
+      class="chat-input"
+      placeholder="请输入消息..."
+      bindinput="onInput" 
+      value="{{query}}"
+    />
+    <button class="send-button" bindtap="onSend">发送</button>
+  </view>
+</view>

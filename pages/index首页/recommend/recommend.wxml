@@ -1,0 +1,65 @@
+<!--pages/index首页/recommend/recommend.wxml-->
+<!-- <text>pages/index首页/recommend/recommend.wxml</text> -->
+<view>
+<!-- 顶部渐变图片区域 -->
+  <view class="image-container">  
+    <image src="https://img.cndoct.com/upload/202209/02/202209021506241197.jpeg" mode="aspectFill" class="image"></image>  
+    <view class="gradient"></view>  
+  </view>
+<!-- 中药常识更新部分 -->
+  <view class="information">
+    <view class="information_title">中药常识</view>
+    <view class="information_update">・已更新3期</view>
+  </view>
+  <!-- 切换按钮部分 -->
+  <view class="main_content">
+    <view class="chose">
+    <view  class="{{num==1?'box1':''}}" bindtap="Click1">介绍</view>
+    <view  class="{{num==2?'box1':''}}" bindtap="Click2">目录</view>
+  </view>
+
+  <view class="{{num===1?'introduce':'view_hidden'}}" >
+    以中国传统医药理论指导采集、炮制、制剂，说明作用机理，指导临床应用的药物，统称为中药。简而言之，中药就是指在中医理论指导下，用于预防、治疗、诊断疾病并具有康复与保健作用的物质。中药主要来源于天然药及其加工品，包括植物药、动物药、矿物药及部分化学、生物制品类药物。
+   </view> 
+  <view class="{{num===2?'directory directory_1':'view_hidden directory_1'}}">
+    <text>内容</text>
+    <view class="directory_list" bindtap="Toconception">  
+      <view class="directory_list_left">
+         <image src="../../index首页/image/医生.png" mode=""/>
+      </view>
+      <view class="directory_list_title">中药的概念</view>
+      <view class="directory_list_time">2024-08-08 23:55:34</view>
+      <view class="directory_list_unlock">
+        <image src="../../index首页/image/解锁.png" mode=""/>
+      </view>
+    </view>
+
+    <view class="directory_list" bindtap="Toconception">  
+      <view class="directory_list_left">
+         <image src="../../index首页/image/医生.png" mode=""/>
+      </view>
+      <view class="directory_list_title">中药的概念</view>
+      <view class="directory_list_time">2024-08-08 23:55:34</view>
+      <view class="directory_list_unlock">
+        <image src="../../index首页/image/解锁.png" mode=""/>
+      </view>
+    </view>
+
+    <view class="directory_list" bindtap="Toconception">  
+      <view class="directory_list_left">
+         <image src="../../index首页/image/医生.png" mode=""/>
+      </view>
+      <view class="directory_list_title">中药的概念</view>
+      <view class="directory_list_time">2024-08-08 23:55:34</view>
+      <view class="directory_list_unlock">
+        <image src="../../index首页/image/解锁.png" mode=""/>
+      </view>
+    </view>
+
+    <!-- 底线 -->
+     <view style="text-align: center; margin-bottom: 10rpx;">人家也是有底线的哟~~~</view>
+  </view>
+  </view>
+</view>
+
+

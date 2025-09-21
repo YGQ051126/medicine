@@ -1,0 +1,113 @@
+page{
+  /* background-color: #fffdf5; */
+  background-color: #fffdf5;
+  position: relative;
+}
+
+/* 切换栏 */
+.container {  
+  display: flex;  
+  flex-direction: column;  
+  align-items: center;  
+  position: relative; /* 固定定位 */  
+  top: 0;  
+  left: 0;  
+  width: 100%;  
+  z-index: 999; /* 确保在最上层显示 */  
+}  
+
+.tab-bar {  
+  position: absolute;
+  top: 0%;
+  width: 750rpx; /* 选项条宽度 */  
+  display: flex;  
+  justify-content: space-around;  
+  background-color: #f0f0f0;  
+}  
+
+.tab {  
+  padding: 15px;  
+  text-align: center;  
+  flex: 1;  
+}  
+
+.active {  
+  background-color: #e0e0e0; /* 选中时背景颜色 */  
+  color: white; /* 选中时字体颜色 */  
+}  
+
+.content {  
+  position: absolute;
+  top: 26%;
+  width: 100%; /* 内容显示模块的宽度 */  
+  margin-left: 25rpx; /* 左边距 */  
+  margin-right: 25rpx; /* 右边距 */  
+  flex: 1;  
+  /* 高度为屏幕的 100% 减去选项条的高度 */  
+  /* height: calc(100vh - 100rpx);  */
+  overflow: scroll; /* 如果内容超出，可以滚动 */  
+  background-color: #fffdf5; /* 背景颜色 */  
+}
+
+
+/* 内容 */
+/* .health{
+  width: 700rpx;
+  height: 100%;
+  background-color: #fffdf5;
+  margin: 12px 25rpx;
+  border-radius: 5px;
+  overflow: hidden;
+  flex-direction: column;
+} */
+
+
+
+.health_list{
+  background-color: #fffdf5;
+  width: 700rpx;
+  height: 200rpx;
+  margin: 0 25rpx;
+  border-bottom: 1px solid #f1f1ef;
+  display: flex;
+}
+
+.health_list:nth-child(n+1){
+  margin-top: 25rpx;
+}
+.health_list_item_title{
+  width: 420rpx;
+  height: 38rpx;
+  margin-top: 20rpx;
+  margin-bottom: 10rpx;
+  color: black;
+}
+
+.health_list_item_essay{
+  margin-bottom: 25rpx;
+  width: 420rpx;
+  height: 34rpx;
+  line-height: 34rpx;
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.health_list_time{
+  width: 150rpx;
+  height: 38rpx;
+  /* display: block; */
+  justify-content: right;
+  margin-left: 290rpx;
+  padding-right: 50rpx;
+}
+
+.health_list_right{
+  height: 160rpx;
+  width: 160rpx;
+}
+.health_list_item_image{
+  width: 100%;
+  height: 100%;
+}
+

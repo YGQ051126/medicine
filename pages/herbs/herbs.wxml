@@ -1,0 +1,9 @@
+<!--pages/herbs/herbs.wxml-->
+<!-- 搜索框 -->
+
+<!-- 拍照/图片识别 -->
+<view>
+  <button class="photo" bindtap="takePhoto">点击拍照</button>
+</view>
+<view>2</view>
+<!-- 个别草药介绍 -->

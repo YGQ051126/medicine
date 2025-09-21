@@ -1,0 +1,62 @@
+{
+  "entryPagePath": "pages/index首页/index",
+  "pages": [
+    "pages/index首页/index",
+    "pages/我的/页面1",
+    "pages/中药查询/页面2",
+    "pages/在线诊疗/页面3",
+    "pages/index/index",
+    "pages/herbs/herbs",
+    "pages/list/list",
+    "pages/photo/photo",
+    "pages/search/search",
+    "pages/test/test"
+  ],
+  "window": {
+    "navigationBarTitleText": "测试主页",
+    "navigationBarBackgroundColor": "#f3514f",
+    "enablePullDownRefresh": true,
+    "backgroundColor": "#ffffff",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "selectedColor": "#f3514f",
+    "backgroundColor": "#efefef",
+    "list": [
+      {
+        "text": "主页",
+        "pagePath": "pages/index首页/index",
+        "iconPath": "image/hua.png",
+        "selectedIconPath": "image/hua2.png"
+      },
+      {
+        "text": "中药查询",
+        "pagePath": "pages/中药查询/页面2",
+        "selectedIconPath": "image/hua.png",
+        "iconPath": "image/hua2.png"
+      },
+      {
+        "text": "在线诊疗",
+        "pagePath": "pages/search/search",
+        "selectedIconPath": "image/hua.png",
+        "iconPath": "image/hua2.png"
+      },
+      {
+        "text": "草药",
+        "pagePath": "pages/test/test",
+        "selectedIconPath": "image/hua.png",
+        "iconPath": "image/hua2.png"
+      },
+      {
+        "text": "我的",
+        "pagePath": "pages/我的/页面1",
+        "selectedIconPath": "image/hua.png",
+        "iconPath": "image/hua2.png"
+      }
+      
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

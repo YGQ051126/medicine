@@ -1,0 +1,21 @@
+// pages/index首页/recommend/recommend.js
+Page({
+  data:{
+    num:1
+  },
+  Click1(){
+    this.setData({
+        num:1
+    })
+},
+Click2(){
+    this.setData({
+        num:2
+    })
+},
+Toconception: function() {  
+  wx.navigateTo({  
+      url: '/pages/index首页/conception/conception', // 确保路径正确  
+  });  
+}  
+})

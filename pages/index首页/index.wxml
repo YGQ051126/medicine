@@ -1,0 +1,190 @@
+<!-- 轮播图区域 -->
+<view>
+  <swiper 
+  autoplay 
+  interval="3000" 
+  indicator-dots 
+  indicator-color="#fff"
+  indicator-active-color="#f3514f"
+  circular
+  class="swiper-box"
+  >
+    <swiper-item class="swiper-item" >
+      <image src="../../pages/index首页/image/swiper-1.jpg" show-menu-by-longpress="true"></image>
+    </swiper-item>
+
+    <swiper-item class="swiper-item">
+     <image src="https://ts1.cn.mm.bing.net/th/id/R-C.dffd8e8ecda1a81b366d8b9a6d5d5b99?rik=uBgmfORqUlfFTw&riu=http%3a%2f%2fp7.itc.cn%2fimages01%2f20201010%2f82114b5d70e74c4693a02accfffcef94.jpeg&ehk=vDNOBsGxJw344aTd9pQhKQOWdzDRklChoNL9p79SP6I%3d&risl=&pid=ImgRaw&r=0"></image>
+    </swiper-item>
+
+    <swiper-item class="swiper-item">
+      <image src="https://img.cndoct.com/upload/202208/09/202208091607015024.jpeg"></image>
+    </swiper-item>
+    
+
+  </swiper>
+</view>
+<!--中药常识-->
+<view class="common_sense">
+  <!-- 左1 图片 -->
+  <view class="left_1" bind:tap="ToRecommend">
+    <image src="../../pages/index首页/image/left_11.jpg" mode=""/>
+    <text class="left_1_text1">中药常识</text>
+    <text class="left_1_text2">功效、煎服、炮制等</text>
+  </view>
+  <view class="right">
+    <!-- 右上图片 -->
+    <view class="right_2" bind:tap="ToPrescription">
+    <image src="../../pages/index首页/image/right_2.jpg" mode=""/>
+    <text class="right_2_text1">中药方剂</text>
+    <text class="right_2_text2">汇集众多方剂</text>
+    </view>
+    <!-- 右下图片 -->
+     <view class="right_3" bind:tap="ToRecognize">
+       <image src="../../pages/index首页/image/right_3.jpg" mode=""/>
+       <text class="right_3_text1">认识中药</text>
+       <text class="right_3_text2">中药药物展示</text>
+     </view>
+  </view>
+</view>
+
+<!-- 热门中草药 -->
+<view class="hot">  
+    <view class="hot_title">热门中草药</view>  
+
+    <view class="hot_list">  
+
+        <view class="hot_item" bind:tap="ToHerbal">  
+            <view class="health_img">  
+                <image src="../../pages/index首页/image/人参.jpg"  class="image" />   
+            </view>  
+            <text class="hot_text">人参</text>  
+        </view>  
+
+        <view class="hot_item" bind:tap="ToHerbal">  
+            <view class="health_img">  
+                <image src="../../pages/index首页/image/甘草.jpg"  class="image" />   
+            </view>  
+            <text class="hot_text">甘草</text>  
+        </view> 
+
+        <view class="hot_item" bind:tap="ToHerbal">  
+            <view class="health_img">  
+                <image src="../../pages/index首页/image/灵芝.jpg"  class="image" />   
+            </view>  
+            <text class="hot_text">灵芝</text>  
+        </view> 
+
+        <view class="hot_item" bind:tap="ToHerbal">  
+            <view class="health_img">  
+                <image src="../../pages/index首页/image/黄芪.jpg"  class="image" />   
+            </view>  
+            <text class="hot_text">黄芪</text>  
+        </view> 
+
+        <view class="hot_item" bind:tap="ToHerbal">  
+            <view class="health_img">  
+                <image src="../../pages/index首页/image/当归.jpg"  class="image" />   
+            </view>  
+            <text class="hot_text">当归</text>  
+        </view> 
+
+        <view class="hot_item" bind:tap="ToHerbal">  
+            <view class="health_img">  
+                <image src="../../pages/index首页/image/葛根.jpg"  class="image" />   
+            </view>  
+            <text class="hot_text">葛根</text>  
+        </view> 
+
+        <view class="hot_item" bind:tap="ToHerbal">  
+            <view class="health_img">  
+                <image src="../../pages/index首页/image/藏红花.jpg"  class="image" />   
+            </view>  
+            <text class="hot_text">藏红花</text>  
+        </view> 
+
+        <view class="hot_item" bind:tap="ToHerbal">  
+            <view class="health_img">  
+                <image src="../../pages/index首页/image/冬虫夏草.jpg"  class="image" />   
+            </view>  
+            <text class="hot_text">冬虫夏草</text>  
+        </view> 
+
+    </view>  
+</view>
+
+<!-- 中医养生 -->
+<view class="health">
+  <!-- 顶部标题 --> 
+  <view class="health_top">
+    <view class="health_title">中医养生</view>
+    <view class="more" bind:tap="ToMore">More ></view>
+  </view>
+
+  <!-- 底下内容列表 -->
+  <view class="health_list" bind:tap="ToTherapy">
+  <!-- 左边：标题、内容、时间 -->
+  <view class="health_list_left">
+    <view class="health_list_item_title" style="font-size: 16px;">
+    血瘀学说与活血化瘀治法
+   </view>
+   <view class="health_list_item_essay" style="color: #999999;"> 
+    血瘀学说与活血化瘀血瘀学说与活血化瘀
+   </view>
+   <view class="health_list_time" style="color: #999999; font-size: small;">
+   2024-08-06
+   </view>
+  </view>
+  <!-- 右边：事件 -->
+  <view class="health_list_right">
+    <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+  </view>
+
+  </view>
+
+  <view class="health_list" bind:tap="ToTherapy">
+  <!-- 左边：标题、内容、时间 -->
+  <view class="health_list_left">
+    <view class="health_list_item_title" style="font-size: 16px;">
+    血瘀学说与活血化瘀治法
+   </view>
+   <view class="health_list_item_essay" style="color: #999999;"> 
+    血瘀学说与活血化瘀血瘀学说与活血化瘀
+   </view>
+   <view class="health_list_time" style="color: #999999; font-size: small;">
+   2024-08-06
+   </view>
+  </view>
+  <!-- 右边：事件 -->
+  <view class="health_list_right">
+    <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+  </view>
+
+  </view>
+
+  <view class="health_list" bind:tap="ToTherapy">
+  <!-- 左边：标题、内容、时间 -->
+  <view class="health_list_left">
+    <view class="health_list_item_title" style="font-size: 16px;">
+    血瘀学说与活血化瘀治法
+   </view>
+   <view class="health_list_item_essay" style="color: #999999;"> 
+    血瘀学说与活血化瘀血瘀学说与活血化瘀
+   </view>
+   <view class="health_list_time" style="color: #999999; font-size: small;">
+   2024-08-06
+   </view>
+  </view>
+  <!-- 右边：事件 -->
+  <view class="health_list_right">
+    <image src="https://tse3-mm.cn.bing.net/th/id/OIP-C.pJDgpp-tREN9qJc1QLkCIAHaF_?rs=1&pid=ImgDetMain" mode="" class="health_list_item_image"/>
+  </view>
+
+  </view>
+
+
+
+</view>
+
+<!-- 底线 -->
+<view class="buttom" style="text-align: center; margin-bottom: 10rpx;">人家也是有底线的哟~~~</view>

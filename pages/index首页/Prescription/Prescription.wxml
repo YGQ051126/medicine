@@ -1,0 +1,66 @@
+<!--pages/index首页/recommend/recommend.wxml-->
+<!-- <text>pages/index首页/recommend/recommend.wxml</text> -->
+<view>
+<!-- 顶部渐变图片区域 -->
+  <view class="image-container">  
+    <image src="https://himg.lifetimes.cn/dp/api/files/imageDir/b64fbfce6b3e2f7fc93bc765e66bc2f8u1.png" mode="aspectFill" class="image"></image>  
+    <view class="gradient"></view>  
+  </view>
+<!-- 中药常识更新部分 -->
+  <view class="information">
+    <view class="information_title">中药方剂</view>
+    <view class="information_update">・已更新3期</view>
+  </view>
+  <!-- 切换按钮部分 -->
+  <view class="main_content">
+    <view class="chose">
+    <view  class="{{num==1?'box1':''}}" bindtap="Click1">介绍</view>
+    <view  class="{{num==2?'box1':''}}" bindtap="Click2">目录</view>
+  </view>
+  <!-- 左边：介绍模块 -->
+  <view class="{{num===1?'introduce':'view_hidden'}}" >
+    方剂是按照组方原则，选择适宜的药物，酌定用量，确定适当的剂型和用法，妥善配伍而成。方剂的组成既不是随意的药物的堆砌，从方剂的形式上看，它只是一些药名、药量、剂型的直接记录，但其内涵却非常丰富。
+   </view> 
+   <!-- 右边目录模块 -->
+  <view class="{{num===2?'directory directory_1':'view_hidden directory_1'}}">
+    <text>内容</text>
+    <view class="directory_list" bindtap="Tomedicament">  
+      <view class="directory_list_left">
+         <image src="../../index首页/image/医生.png" mode=""/>
+      </view>
+      <view class="directory_list_title">桂枝人参汤</view>
+      <view class="directory_list_time">2024-08-09 21:50:32</view>
+      <view class="directory_list_unlock">
+        <image src="../../index首页/image/解锁.png" mode=""/>
+      </view>
+    </view>
+
+    <view class="directory_list" bindtap="Tomedicament">  
+      <view class="directory_list_left">
+         <image src="../../index首页/image/医生.png" mode=""/>
+      </view>
+      <view class="directory_list_title">桂枝人参汤</view>
+      <view class="directory_list_time">2024-08-09 21:50:32</view>
+      <view class="directory_list_unlock">
+        <image src="../../index首页/image/解锁.png" mode=""/>
+      </view>
+    </view>
+
+    <view class="directory_list" bindtap="Tomedicament">  
+      <view class="directory_list_left">
+         <image src="../../index首页/image/医生.png" mode=""/>
+      </view>
+      <view class="directory_list_title">桂枝人参汤</view>
+      <view class="directory_list_time">2024-08-09 21:50:32</view>
+      <view class="directory_list_unlock">
+        <image src="../../index首页/image/解锁.png" mode=""/>
+      </view>
+    </view>
+
+    <!-- 底线 -->
+     <view style="text-align: center; margin-bottom: 10rpx;">人家也是有底线的哟~~~</view>
+  </view>
+  </view>
+</view>
+
+

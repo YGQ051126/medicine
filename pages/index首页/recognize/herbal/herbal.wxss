@@ -1,0 +1,91 @@
+/* pages/index首页/conception/conception.wxss */
+page{
+  background-color: #fffdf5;
+}
+.title{
+  font-style: 16px;
+  font-weight: bold;
+  margin-left: 25rpx;
+}
+.time{
+  font-size: 14px;
+  color: #ada5ae;
+  margin-bottom: 10px;
+  margin-left: 25rpx;
+}
+.content{
+  width: 700rpx;
+  margin: 10rpx 25rpx;
+}
+
+/* 底部评论 */
+.comments{
+  width: 100%;
+  height: 600rpx;
+  background-color: #fffdf5;
+  /* margin-left: 25rpx; */
+}
+.comments_top{
+  height: 34px;
+  line-height: 34px;
+  font-size: 16px;
+  margin-left: 25rpx;
+  /* border-bottom: 1px solid #ada5ae; */
+}
+.comments_main{
+  margin:300rpx auto;
+  text-align: center;
+  font-style: 12px;
+  color: #ada5ae;
+}
+.shadow-box {  
+  position: relative;  
+  background-color: white; /* 背景颜色 */  
+  width: 100%;
+  height: 140rpx;
+  box-shadow: 0 -5px 10px rgba(173, 165, 174, 0.5); /* 上阴影效果 */  
+  /* 下面两行是为了让阴影更明显，可以根据需要调整 */  
+  z-index: 1; /* 确保被阴影的元素在其他元素上面 */  
+  background-color: #fffdf5;
+  display: flex;
+
+
+}
+.input-container {  
+  margin: 25rpx 20rpx;
+  position: absolute;
+}  
+
+.oval-input { 
+  width: 360rpx; /* 宽度设置为100%以便自适应 */  
+  height: 60rpx; /* 输入框高度，根据需要调整 */  
+  border: 1px solid #ccc; /* 边框颜色 */  
+  border-radius: 20px; /* 圆角设置，达到椭圆形效果 */  
+  padding: 0 15px; /* 内边距，左右各15px */  
+  font-size: 16px; /* 字体大小 */  
+  outline: none; /* 取消输入框的轮廓 */  
+  box-sizing: border-box; /* 确保内边距和边框不会影响整体宽度 */  
+  background-color: #DCDCDC;
+}
+.shadow-box-image{
+  width: 50rpx;
+  height: 50rpx;
+  position: absolute;
+  
+}
+.shadow-box-image image{
+  width: 100%;
+  height: 100%;
+}
+.image1{
+  top: 12%;
+  left: 115%;
+}
+.image2{
+  top: 12%;
+  left: 147%;
+}
+.image3{
+  top: 12%;
+  left: 177%;
+}

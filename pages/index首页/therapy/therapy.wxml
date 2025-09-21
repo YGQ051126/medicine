@@ -1,0 +1,70 @@
+<!--pages/index首页/therapy/therapy.wxml-->
+<!-- <text>pages/index首页/therapy/therapy.wxml</text> -->
+<!--pages/index首页/conception/conception.wxml-->
+<!-- <text>pages/index首页/conception/conception.wxml</text> -->
+
+
+
+
+
+<!-- 内容 -->
+<view class="title">血瘀学说与活血瘀治法</view>
+<view class="time">2024-08-09 21:50:32    *阅读 9999+</view>
+<view class="content">
+  　瘀血学说是祖国医学中具有独特理论体系的一门学说。其学术渊源可上溯秦汉，但倡导于明清。
+
+　　“瘀血”既是一些病的病理产物，又是一种致病的因素，不论瘀血为病理产物，或为新的致病因素，均是有害人体的恶血，必当除之。因此，凡是“瘀血”因病而生，既由疾病而导致“瘀血”者或因“瘀血”而导致引发疾病者，均当审因化瘀 医学 教育网搜集整理 。医学教育网
+
+　　近十年来，瘀血学说更为现代医家所关注，国内外广泛开展对活血化瘀的研究，在临床方面，为一些难治之病开创了新的治疗途径，也取得了很大的成就。如：内科运用“活血化瘀法”治疗心脑血管疾病、胶原系统疾病、肝病；妇科运用“活血化瘀法”治疗月经紊乱、痛经、闭经、子宫肌瘤、子宫内膜异位症；骨科治疗外伤后遗症；眼科治疗白内障、青光眼术后并发症、眼底瘀血等，均取得了很好的疗效。这一点引起了国内外医药界的广泛关注和反响，说明了活血化瘀法蕴藏着很大的医学潜能。
+
+　　血瘀症的诊断标准
+
+　　一、临床医学教育网
+
+　　1、舌质紫暗
+
+　　2、脉涩 医学 教育网搜集整理
+
+　　3、内脏、肢体、表皮有固定性疼痛
+
+　　4、内脏、肢体、表皮有固定性肿块
+
+　　5、肌肤甲错
+
+　　6、皮肤血管异常或色素沉着
+
+　　7、月经异常
+
+　　二、实验室标准
+
+　　1、微循环障碍
+
+　　2、血液流变性异常
+
+　　3、血小板聚集性增高
+
+　　4、CT、脑血管造影显示有血管阻塞
+。
+</view>
+<view  style="width:100%; height: 50rpx; background-color: #DCDCDC;  "></view>
+
+<view class="comments">
+  <view class="comments_top">评论</view>
+  <view  style="width:100%; height: 1px; background-color: #ada5ae;  "></view>
+  <view class="comments_main">暂无评论，快来评论吧！</view>
+</view>
+<view class="shadow-box">  
+    <!-- 你的内容 -->  
+    <view class="input-container">  
+        <input class="oval-input" placeholder="请输入内容..." />  
+        <view class="shadow-box-image image1">
+          <image src="../../index首页/image/评论.png" mode=""/>
+        </view>
+        <view class="shadow-box-image image2">
+          <image src="../../index首页/image/点赞.png" mode=""/>
+        </view>
+        <view class="shadow-box-image image3">
+          <image src="../../index首页/image/上传.png" mode=""/>
+        </view>
+    </view> 
+</view>  
