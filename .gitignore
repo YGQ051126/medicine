@@ -20,7 +20,6 @@ yarn-error.log*
 # 微信小程序相关
 miniprogram_npm/
 dist/
-*.log
 
 # 操作系统相关
 .DS_Store
@@ -30,9 +29,11 @@ Thumbs.db
 .vscode/
 .idea/
 
-# 上传文件
+# 上传文件和缓存
 uploads/
 src/uploads/
+src/__pycache__/
+*.log
 
 # 模型文件（如果太大可考虑排除）
 # herb_classifier_model.pth
