@@ -1,2 +1,43 @@
-<!--pages/新页面1/页面1.wxml-->
-<text>pages/新页面1/页面1.wxml</text>
+<!-- 顶部用户信息区域 -->
+<view class="user-container" bindtap="onUserInfoTap">
+  <image class="avatar" src="{{userInfo.avatarUrl}}" mode="widthFix"></image>
+  <view class="user-info">
+    <view class="nickname">{{userInfo.nickname}}</view>
+    <view class="phone">{{userInfo.phone || '未绑定手机'}}</view>
+  </view>
+  <view class="arrow">→</view>
+</view>
+
+<!-- 功能菜单区域 -->
+<view class="menu-list">
+  <view 
+    class="menu-item" 
+    wx:for="{{menuList}}" 
+    wx:key="index"
+    bindtap="onMenuTap"
+    data-path="{{item.path}}"
+  >
+    <!-- 使用自定义图片图标 -->
+    <image class="menu-icon" src="{{item.icon}}" mode="widthFix"></image>
+    
+    <view class="menu-name">{{item.name}}</view>
+    
+    <!-- 右侧区域（徽章+箭头） -->
+    <view class="menu-right">
+      <view class="badge" wx:if="{{item.badge}}">{{item.badge}}</view>
+      <view class="menu-arrow">→</view>
+    </view>
+  </view>
+</view>
+
+<!-- 退出登录按钮（仅登录状态显示） -->
+<view 
+  class="logout-btn" 
+  bindtap="onLogout"
+  wx:if="{{userInfo.isLogin}}"
+>
+  退出登录
+</view>
+
+<!-- 版本信息 -->
+<view class="version">{{version}}</view>

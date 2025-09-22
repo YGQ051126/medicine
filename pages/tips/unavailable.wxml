@@ -1,0 +1,35 @@
+<view class="tips-container">
+  <!-- 背景装饰元素（增强层次感，无实际功能） -->
+  <view class="bg-decor decor-1"></view>
+  <view class="bg-decor decor-2"></view>
+
+  <!-- 核心提示区域 -->
+  <view class="core-content">
+    <!-- 动态图标（带多种动画效果，模拟"开发中"状态） -->
+    <view class="icon-container">
+      <view class="dev-icon">🔧</view>
+    </view>
+
+    <!-- 标题与描述 -->
+    <view class="title">功能暂未开发</view>
+    <view class="desc">
+      该功能正在快马加鞭开发中<br/>
+      敬请期待更完善的体验～
+    </view>
+
+    <!-- 操作按钮区域 -->
+    <view class="btn-group">
+      <button class="back-btn" bindtap="goBack">
+        返回我的
+      </button>
+      <button class="feedback-btn" bindtap="goFeedback">
+        反馈建议
+      </button>
+    </view>
+  </view>
+
+  <!-- 底部辅助提示 -->
+  <view class="footer-tip">
+    如有紧急需求，可联系客服：114514-2778
+  </view>
+</view>

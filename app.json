@@ -10,6 +10,7 @@
     "pages/list/list",
     "pages/photo/photo",
     "pages/search/search",
+    "pages/tips/unavailable",
     "pages/test/test"
   ],
   "window": {

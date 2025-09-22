@@ -1,0 +1,172 @@
+/* 全局样式 */
+page {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 背景装饰元素（淡色圆形，增加层次感） */
+.bg-decor {
+  position: absolute;
+  border-radius: 50%;
+  background-color: rgba(56, 189, 248, 0.1);
+  z-index: 0;
+  /* 为背景添加缓慢动画，增强页面活力 */
+  animation: float 20s ease-in-out infinite;
+}
+.decor-1 {
+  width: 600rpx;
+  height: 600rpx;
+  top: -200rpx;
+  left: -100rpx;
+  animation-delay: 0s;
+}
+.decor-2 {
+  width: 400rpx;
+  height: 400rpx;
+  bottom: -150rpx;
+  right: -100rpx;
+  animation-delay: -10s;
+}
+
+/* 核心内容区域（居中布局） */
+.core-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 30rpx;
+  min-height: 80vh;
+}
+
+/* 开发中图标（带旋转+脉冲+浮动动画） */
+.icon-container {
+  margin-bottom: 50rpx;
+}
+.dev-icon {
+  font-size: 140rpx;
+  color: #38bdf8;
+  /* 组合动画：旋转+脉冲+浮动 */
+  animation: 
+    rotate 6s linear infinite, 
+    pulse 1.5s ease-in-out infinite,
+    float 3s ease-in-out infinite;
+}
+
+/* 旋转动画 - 速度加快，更显活跃 */
+@keyframes rotate {
+  from { transform: rotate(0deg) translateY(0); }
+  to { transform: rotate(360deg) translateY(0); }
+}
+
+/* 脉冲动画 - 增强缩放效果，更有节奏感 */
+@keyframes pulse {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  50% { transform: scale(1.2) rotate(0deg); }
+}
+
+/* 浮动动画 - 轻微上下移动，增加活力 */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20rpx); }
+}
+
+/* 标题与描述 */
+.title {
+  font-size: 40rpx;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 20rpx;
+  text-align: center;
+  /* 为标题添加淡入效果 */
+  animation: fadeIn 0.8s ease-out;
+}
+.desc {
+  font-size: 28rpx;
+  color: #6b7280;
+  line-height: 1.6;
+  text-align: center;
+  margin-bottom: 80rpx;
+  max-width: 500rpx;
+  /* 为描述添加延迟淡入效果，增强层次感 */
+  animation: fadeIn 0.8s ease-out 0.2s forwards;
+  opacity: 0;
+}
+
+/* 淡入动画 */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20rpx); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 按钮组（横向排列，适配小屏） */
+.btn-group {
+  display: flex;
+  gap: 20rpx;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  max-width: 500rpx;
+  /* 为按钮组添加延迟淡入效果 */
+  animation: fadeIn 0.8s ease-out 0.4s forwards;
+  opacity: 0;
+}
+/* 返回按钮（主按钮） */
+.back-btn {
+  flex: 1;
+  min-width: 220rpx;
+  height: 88rpx;
+  line-height: 88rpx;
+  font-size: 32rpx;
+  font-weight: 500;
+  background-color: #38bdf8;
+  color: white;
+  border-radius: 44rpx;
+  border: none;
+  /* 点击反馈和悬停效果 */
+  transition: all 0.2s;
+}
+.back-btn:active {
+  background-color: #2596be;
+  transform: scale(0.98);
+}
+.back-btn:hover {
+  box-shadow: 0 8rpx 16rpx rgba(56, 189, 248, 0.2);
+}
+/* 反馈按钮（次要按钮） */
+.feedback-btn {
+  flex: 1;
+  min-width: 220rpx;
+  height: 88rpx;
+  line-height: 88rpx;
+  font-size: 32rpx;
+  font-weight: 500;
+  background-color: white;
+  color: #38bdf8;
+  border-radius: 44rpx;
+  border: 2rpx solid #38bdf8;
+  transition: all 0.2s;
+}
+.feedback-btn:active {
+  background-color: rgba(56, 189, 248, 0.1);
+  transform: scale(0.98);
+}
+.feedback-btn:hover {
+  box-shadow: 0 8rpx 16rpx rgba(56, 189, 248, 0.1);
+}
+
+/* 底部辅助提示 */
+.footer-tip {
+  position: relative;
+  z-index: 1;
+  font-size: 24rpx;
+  color: #798496;
+  text-align: center;
+  padding: 20rpx 0 40rpx;
+  /* 为底部提示添加延迟淡入效果 */
+  animation: fadeIn 0.8s ease-out 0.6s forwards;
+  opacity: 0;
+}

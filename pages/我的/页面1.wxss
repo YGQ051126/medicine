@@ -1,2 +1,107 @@
-/* pages/新页面1/页面1.wxss */
-/* pages/新页面2/页面2.wxss */
+page {
+  background-color: #f5f5f5;
+  min-height: 100%;
+}
+
+/* 用户信息区域 */
+.user-container {
+  display: flex;
+  align-items: center;
+  padding: 30rpx 30rpx 40rpx;
+  background-color: #fff;
+  margin-bottom: 20rpx;
+}
+
+.avatar {
+  width: 140rpx;
+  height: 140rpx;
+  border-radius: 50%;
+  margin-right: 30rpx;
+  border: 2rpx solid #eee;
+}
+
+.user-info {
+  flex: 1;
+}
+
+.nickname {
+  font-size: 36rpx;
+  font-weight: 500;
+  margin-bottom: 10rpx;
+}
+
+.phone {
+  font-size: 28rpx;
+  color: #666;
+}
+
+.arrow {
+  color: #ccc;
+  font-size: 32rpx;
+}
+
+/* 功能菜单区域 */
+.menu-list {
+  background-color: #fff;
+  margin-bottom: 20rpx;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  padding: 28rpx 30rpx;
+  border-bottom: 1rpx solid #f1f1f1;
+}
+
+.menu-icon {
+  margin-right: 30rpx;
+  width: 44rpx;
+  height: 44rpx;
+}
+
+.menu-name {
+  font-size: 32rpx;
+  flex: 1;
+}
+
+.menu-right {
+  display: flex;
+  align-items: center;
+}
+
+.badge {
+  width: 40rpx;
+  height: 40rpx;
+  background-color: #ff4d4f;
+  color: white;
+  border-radius: 50%;
+  font-size: 24rpx;
+  text-align: center;
+  line-height: 40rpx;
+  margin-right: 15rpx;
+}
+
+.menu-arrow {
+  color: #ccc;
+  font-size: 28rpx;
+}
+
+/* 退出登录按钮 */
+.logout-btn {
+  margin: 50rpx 30rpx;
+  padding: 22rpx 0;
+  text-align: center;
+  border: 1rpx solid #ff4d4f;
+  color: #ff4d4f;
+  border-radius: 8rpx;
+  font-size: 32rpx;
+  background-color: #fff;
+}
+
+/* 版本信息 */
+.version {
+  text-align: center;
+  font-size: 26rpx;
+  color: #999;
+  margin: 30rpx 0 60rpx;
+}
