@@ -27,32 +27,33 @@
       {
         "text": "主页",
         "pagePath": "pages/index首页/index",
-        "iconPath": "image/hua.png",
-        "selectedIconPath": "image/hua2.png"
+        "selectedIconPath": "image/home2.png",
+        "iconPath": "image/home.png"
+        
       },
       {
         "text": "中药查询",
         "pagePath": "pages/中药查询/页面2",
-        "selectedIconPath": "image/hua.png",
-        "iconPath": "image/hua2.png"
+        "selectedIconPath": "image/search2.png",
+        "iconPath": "image/search.png"
       },
       {
         "text": "在线诊疗",
         "pagePath": "pages/search/search",
-        "selectedIconPath": "image/hua.png",
-        "iconPath": "image/hua2.png"
+        "selectedIconPath": "image/chat2.png",
+        "iconPath": "image/chat.png"
       },
       {
         "text": "草药",
         "pagePath": "pages/test/test",
-        "selectedIconPath": "image/hua.png",
-        "iconPath": "image/hua2.png"
+        "selectedIconPath": "image/herb2.png",
+        "iconPath": "image/herb.png"
       },
       {
         "text": "我的",
         "pagePath": "pages/我的/页面1",
-        "selectedIconPath": "image/hua.png",
-        "iconPath": "image/hua2.png"
+        "selectedIconPath": "image/profile2.png",
+        "iconPath": "image/profile.png"
       }
       
     ]
